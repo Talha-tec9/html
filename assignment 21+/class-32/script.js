@@ -102,7 +102,97 @@
 //     console.log("Please enter a valid negative floating-point number.");
 // }
 
-// Q12
+// chap 31 to 34 Q/A 
+
+// Q1
+
+// let currentDate = new Date();
+// console.log("Current date and time: " + currentDate);
+
+
+// Q2
+
+// let months = [
+//     "January", "February", "March", "April", "May", "June",
+//     "July", "August", "September", "October", "November", "December"
+// ];
+
+// let newDate = new Date();
+
+// let monthIndex = newDate.getMonth();
+
+// let currentMonth = months[monthIndex];
+
+// console.log("Current Month:", currentMonth);
+
+// alert("Current Month: " + currentMonth);
+
+// Q3
+
+// const days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+
+// const now = new Date();
+
+// const dayIndex = now.getDay();
+
+// const fullDay = days[dayIndex];
+
+// const shortDay = fullDay.slice(0, 3);
+
+// console.log("Today is:", shortDay);
+
+
+// Q4
+
+
+// let age = Number(prompt("Please enter your age:"));
+
+// let currentYear = new Date().getFullYear();
+
+// let birthYear = currentYear - age;
+
+// console.log("Your age is:", age);
+// console.log("Your birth year is:", birthYear);
+
+
+// Q5
+
+
+// let date = new Date();
+// console.log("Current Date:", date);
+
+// date.setFullYear(date.getFullYear() - 100);
+
+// console.log("100 years back, it was:", date);
+
+
+// // Q6
+
+// let currentDate = new Date();
+// console.log("Current Date & Time:", currentDate);
+
+// currentDate.setHours(currentDate.getHours() - 1);
+
+// console.log("1 hour ago, it was:", currentDate);
+
+
+
+// let currentweekday = new Date().getDay();
+
+// console.log(currentweekday);
+
+// let month =new Date().getMonth();
+
+// console.log(month);
+
+// let date = new Date().getDate();
+
+// console.log(date);
+
+// let year = new Date().getFullYear();
+
+// console.log(year);
+
 
 
 
