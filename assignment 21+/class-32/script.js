@@ -193,6 +193,34 @@
 
 // console.log(year);
 
+// chap-34/38 Q/A
 
+// Q1
+
+// function logCurrentDateTime() {
+//   let now = new Date();
+//   console.log(now.toLocaleString());
+// }
+
+// logCurrentDateTime();
+
+// // Q2
+
+// function greetUser(firstName, lastName) {
+//   console.log("Hello: " + firstName + " " + lastName );
+// }
+
+// greetUser("Sultan", "Sabir");
+
+// // Q3
+
+// function addNumbers(num1, num2) {
+//   return num1 + num2;
+// }
+
+// let sum = addNumbers(5, 10);
+// console.log("Sum: " + sum);
+
+// Q4
 
 
